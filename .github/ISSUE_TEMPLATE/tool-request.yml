@@ -1,0 +1,51 @@
+name: Tool or stack request
+description: Request a verified catalog tool, package recipe, or curated stack.
+title: "[Tool]: "
+labels: ["area: catalog", "status: needs-triage"]
+body:
+  - type: input
+    attributes:
+      label: Tool name
+      placeholder: "Example CLI"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Official homepage
+      placeholder: "https://example.com"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Developer workflow
+      description: Explain who needs this tool and what it enables.
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Requested platforms
+      options:
+        - label: Windows / Winget
+        - label: macOS / Homebrew
+        - label: Ubuntu or Debian / APT
+  - type: textarea
+    attributes:
+      label: Verified package identifiers
+      description: Include registry links or commands used to verify each identifier. Do not guess.
+      placeholder: |
+        winget: Vendor.Package
+        brew: package
+        apt: package
+  - type: input
+    attributes:
+      label: Detection command
+      placeholder: "example --version"
+  - type: textarea
+    attributes:
+      label: Dependencies, sign-in, and setup notes
+  - type: checkboxes
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: The proposed recipe does not use shell chaining or download-to-shell installation.
+          required: true
