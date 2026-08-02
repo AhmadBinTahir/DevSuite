@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devsuite-installer"
+version = "3.1.0"
+description = "A safe desktop and CLI workbench for complete developer environments"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Ahmad Bin Tahir" },
+]
+keywords = [
+  "ai-tools",
+  "developer-environment",
+  "developer-tools",
+  "devops",
+  "environment-manager",
+  "installer",
+  "pyqt6",
+  "toolchain",
+  "workstation-setup",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: X11 Applications :: Qt",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Build Tools",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: System :: Installation/Setup",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = [
+  "PyQt6>=6.7",
+  "psutil>=5.9",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/AhmadBinTahir/DevSuite"
+Documentation = "https://github.com/AhmadBinTahir/DevSuite#documentation"
+Repository = "https://github.com/AhmadBinTahir/DevSuite.git"
+Issues = "https://github.com/AhmadBinTahir/DevSuite/issues"
+Changelog = "https://github.com/AhmadBinTahir/DevSuite/blob/main/CHANGELOG.md"
+Security = "https://github.com/AhmadBinTahir/DevSuite/security/policy"
+
+[project.scripts]
+devsuite = "devsuite.main:main"
+
+[project.gui-scripts]
+devsuite-gui = "devsuite.gui:run_gui"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["devsuite*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
