@@ -1,0 +1,60 @@
+name: Bug report
+description: Report reproducible behavior that is broken or incorrect.
+title: "[Bug]: "
+labels: ["type: bug", "status: needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve DevSuite. Remove credentials, tokens, usernames, and private machine details from logs before submitting.
+  - type: checkboxes
+    attributes:
+      label: Preflight
+      options:
+        - label: I searched existing issues for a duplicate.
+          required: true
+        - label: I am using the latest DevSuite release or current `main`.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true
+  - type: input
+    attributes:
+      label: DevSuite version
+      placeholder: "3.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Interface
+      options: [Desktop GUI, CLI, Both]
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, macOS, Ubuntu or Debian, Other Linux]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Describe the observed behavior and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Relevant logs
+      render: shell
+  - type: textarea
+    attributes:
+      label: Additional context
+      description: Add screenshots, package-manager details, or other context.
