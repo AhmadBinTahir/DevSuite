@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/AhmadBinTahir/DevSuite/security/advisories/new
+    about: Report vulnerabilities privately. Do not publish security reports as issues.
+  - name: Support and troubleshooting
+    url: https://github.com/AhmadBinTahir/DevSuite/blob/main/SUPPORT.md
+    about: Review common support routes before opening an issue.
