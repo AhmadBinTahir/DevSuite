@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If DevSuite helps your work, please cite the software using this metadata."
+title: "DevSuite"
+type: software
+authors:
+  - family-names: "Tahir"
+    given-names: "Ahmad Bin"
+repository-code: "https://github.com/AhmadBinTahir/DevSuite"
+url: "https://github.com/AhmadBinTahir/DevSuite"
+license: MIT
+version: 3.1.0
+date-released: 2026-08-02
+keywords:
+  - developer environment
+  - developer tools
+  - package manager
+  - AI coding agents
+  - workstation setup
+  - PyQt6
